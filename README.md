@@ -1,36 +1,50 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# FixMate Client 🛠️
 
-## Getting Started
+Frontend application for **FixMate**, a modern and responsive home service repair booking platform built with Next.js (React), Tailwind CSS, Framer Motion, and Stripe integration.
 
-First, run the development server:
+- **Live Site:** https://fixmate-woad.vercel.app/
+- **Backend Repository:** https://github.com/khalidhasanbadhon502/fixmate-server
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+---
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Tech Stack
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- **Framework:** Next.js / React.js
+- **Styling & UI:** Tailwind CSS, DaisyUI / ShadCN UI
+- **Animations:** Framer Motion
+- **Payment Processing:** Stripe SDK (@stripe/stripe-js)
+- **State & Data Fetching:** React Hooks / Axios
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
+## 🛠️ Features
 
-To learn more about Next.js, take a look at the following resources:
+- **Responsive Landing Page:** Highlighting modern hero sections, key features, and service collections.
+- **Service Catalog & Filtering:** Browse repair services with category-based filtering.
+- **Dynamic Booking System:** Interactive booking form with date, time, and address selection.
+- **Stripe Checkout Payment:** Secure and seamless Stripe payment gateway integration.
+- **Role-Based Dashboards:**
+  - **Customer Dashboard:** Track live booking statuses and payment history.
+  - **Technician Dashboard:** Manage assigned repair jobs and update statuses (`in_progress`, `completed`).
+  - **Admin Dashboard:** Approve/reject service listings and oversee platform management.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Project Structure
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```text
+fixmate-client/
+├── app/
+│   ├── (auth)/
+│   ├── dashboard/
+│   ├── payment/
+│   ├── services/
+│   ├── layout.js
+│   └── page.js
+├── components/
+│   ├── shared/
+│   └── ui/
+├── public/
+├── .env.local
+├── package.json
+└── README.md
